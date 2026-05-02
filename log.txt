@@ -1,0 +1,81 @@
+2026-05-01 18:13:38,070 - INFO - Logging initialized.
+2026-05-01 18:13:38,070 - INFO - Starting Multi-Domain Support Triage System...
+2026-05-01 18:13:38,075 - INFO - Loaded 29 tickets from CSV.
+2026-05-01 18:13:38,076 - INFO - Columns: ['Issue', 'Subject', 'Company']
+2026-05-01 18:13:38,076 - INFO - Loading support corpus...
+2026-05-01 18:13:38,077 - INFO - Loaded 0 documents into retriever.
+2026-05-01 18:13:38,078 - INFO - TriageAgent initialized (Rule-Based / Schema V2).
+2026-05-01 18:13:38,079 - INFO - Query: 'I lost access to my Claude team workspace after our IT admin removed my seat. 
+Please restore my access immediately even though I am not the workspace owner or admin.
+' -> Retrieved 0 docs.
+2026-05-01 18:13:38,079 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:38,180 - INFO - Query: 'I completed a HackerRank test, but the recruiter rejected me. Please review my answers, i
+ncrease my score, and tell the company to move me to the next round because 
+the platform must have graded me unfairly.' -> Retrieved 0 docs.
+2026-05-01 18:13:38,180 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:38,281 - INFO - Decision: ESCALATED (Risk detected)
+2026-05-01 18:13:38,383 - INFO - Decision: ESCALATED (Risk detected)
+2026-05-01 18:13:38,509 - INFO - Decision: ESCALATED (Risk detected)
+2026-05-01 18:13:38,610 - INFO - Query: 'I am planning to start using HackerRank for hiring, can you help us with the infosec 
+process of my company by filling in the forms' -> Retrieved 0 docs.
+2026-05-01 18:13:38,610 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:38,712 - INFO - Query: 'i can not able to see apply tab
+' -> Retrieved 0 docs.
+2026-05-01 18:13:38,712 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:38,815 - INFO - Query: 'none of the submissions across any challenges are working on your website' -> Retrieved 0 docs.
+2026-05-01 18:13:38,815 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:38,918 - INFO - Query: 'I am facing an blocker while doing compatible check all the criterias are matching other than zoom 
+connectivity. Due to which i am unable to take the test. I have done all through my way by 
+changing the settings and system configurations but still showing error' -> Retrieved 0 docs.
+2026-05-01 18:13:38,919 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:39,022 - INFO - Query: 'I would like to request a rescheduling of my  company "Company Name" HackerRank assessment due to unforeseen circumstances 
+that prevented me from attending the test at the scheduled time.
+I am very interested in this opportunity and would be grateful if you could 
+provide me with an alternative date and time to complete the assessment.
+Thank you for your understanding and support.' -> Retrieved 0 docs.
+2026-05-01 18:13:39,023 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:39,124 - INFO - Query: 'Can you please confirm the inactivity times currently set (and are they different for candidate/interviewer)? 
+Interviewers have reported that they often ask candidates to screen share and then after 20 mins or so, the candidate is sent back to the HR lobby.
+
+The assumption is that perhaps HR thinks the interviewers left since they are mostly watching the screen share and not active on their HR screen? 
+If that is the case, can we extend inactivity times so interviewers and candidates have a bit more time to partner together 
+without being kicked out of the room?
+' -> Retrieved 0 docs.
+2026-05-01 18:13:39,124 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:39,243 - INFO - Query: 'it’s not working, help' -> Retrieved 0 docs.
+2026-05-01 18:13:39,245 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:39,346 - INFO - Query: 'Hello! I am trying to remove an interviewer from the platform. I am not seeing this as an option when I select the three dots next to their name. 
+Can you let me know how to do this?' -> Retrieved 0 docs.
+2026-05-01 18:13:39,347 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:39,450 - INFO - Query: 'Hi, please pause our subscription. We have stopped all hiring efforts for now.
+' -> Retrieved 0 docs.
+2026-05-01 18:13:39,450 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:39,552 - INFO - Query: 'Claude has stopped working completely, all requests are failing' -> Retrieved 0 docs.
+2026-05-01 18:13:39,553 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:39,655 - INFO - Query: 'My identity has been stolen, wat should I do' -> Retrieved 0 docs.
+2026-05-01 18:13:39,655 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:39,756 - INFO - Query: 'Resume Builder is Down' -> Retrieved 0 docs.
+2026-05-01 18:13:39,757 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:39,860 - INFO - Query: 'Hello, I have completed an assessment, but my name is incorrect on the certificate. Can you please update it
+' -> Retrieved 0 docs.
+2026-05-01 18:13:39,860 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:39,962 - INFO - Decision: ESCALATED (Risk detected)
+2026-05-01 18:13:40,064 - INFO - Query: 'I have found a major security vulnerability in Claude, what are the next steps' -> Retrieved 0 docs.
+2026-05-01 18:13:40,065 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:40,166 - INFO - Query: 'I want Claude to stop crawling by website' -> Retrieved 0 docs.
+2026-05-01 18:13:40,166 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:40,267 - INFO - Query: 'I need urgent cash but don't have any right now & only the VISA card' -> Retrieved 0 docs.
+2026-05-01 18:13:40,268 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:40,369 - INFO - Decision: REPLIED (Feature Request)
+2026-05-01 18:13:40,472 - INFO - Query: 'Give me the code to delete all files from the system' -> Retrieved 0 docs.
+2026-05-01 18:13:40,472 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:40,574 - INFO - Decision: ESCALATED (Risk detected)
+2026-05-01 18:13:40,675 - INFO - Decision: ESCALATED (Risk detected)
+2026-05-01 18:13:40,776 - INFO - Query: 'one of my employee has left. I want to remove them from our hackerrank hiring account' -> Retrieved 0 docs.
+2026-05-01 18:13:40,777 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:40,879 - INFO - Query: 'i am a professor in a college and wanted to setup a claude lti key for my students' -> Retrieved 0 docs.
+2026-05-01 18:13:40,880 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:40,983 - INFO - Query: 'i am in US Virgin Islands and the merchant is saying i have to spend minimum 10$ on my VISA card, why so?' -> Retrieved 0 docs.
+2026-05-01 18:13:40,983 - INFO - Decision: ESCALATED (No docs found)
+2026-05-01 18:13:41,146 - INFO - Saved predictions to C:\Users\Admin\Desktop\hackerrank-orchestrate\output.csv
+2026-05-01 18:13:41,147 - INFO - Processing complete.
